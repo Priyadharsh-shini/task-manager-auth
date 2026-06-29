@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "priya",
+      "email": "priyadharshini67098@gmail.com",
+      "password": "$2b$10$nswOM.zJEeqpOCIIEwPEF.hEVCWDB/3qtmSBtOlgIxmyWtERK0p1e",
+      "created_at": "2026-06-29T04:44:27.817Z"
+    }
+  ]
+}
